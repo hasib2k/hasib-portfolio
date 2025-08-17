@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronsLeft, ChevronsRight } from 'lucide-react'
 
 // Blog posts data (keep this synchronized with the main blog page)
 const blogPosts = [
@@ -79,59 +79,46 @@ export default function BlogNavigation({ currentSlug }: BlogNavigationProps) {
 
   return (
     <div className="mt-12 pt-8 border-t" style={{borderColor: '#B7C9E2'}}>
-      <div className="flex flex-col md:flex-row justify-between gap-6">
+      <div className="flex flex-row items-center justify-center gap-4 w-full max-w-lg mx-auto mt-2">
         {/* Previous Post */}
-        <div className="flex-1">
+        <div className="flex-1 flex items-center justify-end">
           {prevPost ? (
             <Link
               href={`/blog/${prevPost.slug}`}
-              className="group block p-6 rounded-xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20 hover:scale-105"
-              style={{borderColor: '#B7C9E2'}}
+              aria-label="Previous Article"
+              className="group transition-colors p-2 md:p-0"
             >
-              <div className="flex items-center gap-3 mb-2" style={{color: '#104F8F'}}>
-                <ChevronLeft size={20} />
-                <span className="text-sm font-medium">Previous Article</span>
-              </div>
-              <h3 className="text-lg font-semibold group-hover:opacity-80 transition-opacity" style={{color: '#104F8F'}}>
-                {prevPost.title}
-              </h3>
+              <ChevronsLeft size={32} className="group-hover:text-[#2563eb] transition-colors text-[#104F8F] md:size-[40px]" />
             </Link>
           ) : (
-            <div className="flex-1"></div>
+            <span className="opacity-30 cursor-not-allowed p-2 md:p-0"><ChevronsLeft size={32} className="text-[#B7C9E2] md:size-[40px]" /></span>
           )}
+        </div>
+
+        {/* Centered View All Articles Button */}
+        <div className="flex-shrink-0">
+          <Link
+            href="/blog"
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-base"
+            style={{backgroundColor: '#104F8F', color: 'white'}}>
+            View All Articles
+          </Link>
         </div>
 
         {/* Next Post */}
-        <div className="flex-1">
+        <div className="flex-1 flex items-center justify-start">
           {nextPost ? (
             <Link
               href={`/blog/${nextPost.slug}`}
-              className="group block p-6 rounded-xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20 hover:scale-105 text-right"
-              style={{borderColor: '#B7C9E2'}}
+              aria-label="Next Article"
+              className="group transition-colors p-2 md:p-0"
             >
-              <div className="flex items-center justify-end gap-3 mb-2" style={{color: '#104F8F'}}>
-                <span className="text-sm font-medium">Next Article</span>
-                <ChevronRight size={20} />
-              </div>
-              <h3 className="text-lg font-semibold group-hover:opacity-80 transition-opacity" style={{color: '#104F8F'}}>
-                {nextPost.title}
-              </h3>
+              <ChevronsRight size={32} className="group-hover:text-[#2563eb] transition-colors text-[#104F8F] md:size-[40px]" />
             </Link>
           ) : (
-            <div className="flex-1"></div>
+            <span className="opacity-30 cursor-not-allowed p-2 md:p-0"><ChevronsRight size={32} className="text-[#B7C9E2] md:size-[40px]" /></span>
           )}
         </div>
-      </div>
-
-      {/* Back to Blog Button */}
-      <div className="text-center mt-8">
-        <Link
-          href="/blog"
-          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
-          style={{backgroundColor: '#104F8F', color: 'white'}}
-        >
-          View All Articles
-        </Link>
       </div>
     </div>
   )
