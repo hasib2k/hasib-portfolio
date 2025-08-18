@@ -19,7 +19,7 @@ export default function TestingProjectPage() {
                 <h2 className="text-2xl font-bold mb-4" style={{color: '#104F8F'}}>JICA Official Website</h2>
                 <p className="mb-4" style={{color: '#104F8F'}}>JICA&apos;s official website is a comprehensive portal for the Japan International Cooperation Agency, offering resources on global development, project updates, and international cooperation news. The site is accessible, multilingual, and optimized for performance.</p>
                 <div className="flex gap-4">
-                  <a href="https://www.jica.go.jp/english/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
+                  <a href="https://www.jica.go.jp/english/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
                     <span>Live Demo</span>
                   </a>
                 </div>
@@ -28,7 +28,7 @@ export default function TestingProjectPage() {
                 <h2 className="text-2xl font-bold mb-4" style={{color: '#104F8F'}}>WyzrFriends Social Platform</h2>
                 <p className="mb-4" style={{color: '#104F8F'}}>WyzrFriends is a vibrant social networking platform designed to help users connect, share, and build meaningful communities. Features include real-time chat, group creation, event management, and a modern, mobile-friendly UI with smooth animations.</p>
                 <div className="flex gap-4">
-                  <a href="https://wyzrfriends.com/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
+                  <a href="https://wyzrfriends.com/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
                     <span>Live Demo</span>
                   </a>
                 </div>

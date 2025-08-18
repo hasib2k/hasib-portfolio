@@ -128,7 +128,7 @@ export default function BlogPage() {
     },
     {
       id: 6,
-      title: "Test Automation ROI: Building Business Cases for QA Investment",
+      title: "Test Automation ROI: Building Business Cases for QA",
       excerpt: "Learn how to demonstrate the value of test automation and build compelling business cases for QA tool investments.",
       content: "Effective business case development for test automation requires understanding ROI metrics...",
       author: "Hasib Ahmed",
@@ -174,7 +174,7 @@ export default function BlogPage() {
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {recentPosts.map((post) => (
-                <article key={post.id} className="rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg p-6 transition-all duration-300 transform hover:scale-105" style={{borderColor: '#B7C9E2'}}>
+                <article key={post.id} className="rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg p-6 transition-all duration-300" style={{borderColor: '#B7C9E2'}}>
                   <div className="flex items-center gap-2 mb-4">
                     <span className="px-3 py-1 text-sm font-medium rounded-lg" style={{backgroundColor: '#B7C9E2', color: '#104F8F'}}>
                       {post.category}
@@ -261,7 +261,7 @@ export default function BlogPage() {
                 />
                 <button 
                   type="submit"
-                  className="px-6 py-3 text-white rounded-lg font-semibold transition-all duration-300 hover:opacity-90 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 min-w-[120px]"
+                  className="px-6 py-3 text-white rounded-lg font-semibold transition-all duration-300 hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 min-w-[120px]"
                   style={{backgroundColor: '#104F8F'}}
                   disabled={isSubscribing || isSubscribed}
                 >

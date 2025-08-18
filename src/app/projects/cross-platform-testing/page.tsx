@@ -50,33 +50,10 @@ export default function CrossPlatformTestingFramework() {
               Python-based testing framework supporting web, API, and mobile testing with detailed reporting 
               and CI/CD integration capabilities for comprehensive quality assurance.
             </p>
-            
-            {/* Technologies */}
-            <div className="flex flex-wrap justify-center gap-3 mb-8">
-              {technologies.map((tech, index) => (
-                <span 
-                  key={index}
-                  className="px-4 py-2 rounded-full text-sm font-medium border backdrop-blur-md bg-white/10 shadow-lg"
-                  style={{borderColor: '#B7C9E2', color: '#104F8F'}}
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-            <a
-              href="https://github.com/hasib2k/cross-platform-testing"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-semibold text-white transition-all duration-300 hover:shadow-2xl transform hover:scale-105 shadow-xl"
-              style={{backgroundColor: '#104F8F'}}
-            >
-              <Github size={20} />
-              View Code
-            </a>
+          {/* View Code button removed as requested */}
           </div>
 
           {/* Features */}
@@ -84,7 +61,7 @@ export default function CrossPlatformTestingFramework() {
             {features.map((feature, index) => (
               <div 
                 key={index}
-                className="p-8 rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20 hover:scale-105"
+                className="p-8 rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20"
                 style={{borderColor: '#B7C9E2'}}
               >
                 <feature.icon size={32} style={{color: '#104F8F'}} className="mb-4" />
@@ -111,7 +88,6 @@ export default function CrossPlatformTestingFramework() {
                   Built with Python for maintainability and extensive library ecosystem integration.
                 </p>
               </div>
-              
               <div>
                 <h3 className="text-xl font-semibold mb-3">Testing Capabilities</h3>
                 <ul className="list-disc list-inside space-y-2 leading-relaxed">
@@ -123,7 +99,6 @@ export default function CrossPlatformTestingFramework() {
                   <li>CI/CD integration with Jenkins, GitHub Actions, and Azure DevOps</li>
                 </ul>
               </div>
-
               <div>
                 <h3 className="text-xl font-semibold mb-3">Enterprise Impact</h3>
                 <p className="leading-relaxed">
@@ -136,6 +111,5 @@ export default function CrossPlatformTestingFramework() {
           </div>
         </div>
       </div>
-    </div>
   )
 }

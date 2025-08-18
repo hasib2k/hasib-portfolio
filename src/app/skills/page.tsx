@@ -3,24 +3,26 @@ import { Code, Globe, Cloud, Cpu, Palette, Users } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Skills - Hasib Ahmed',
-  description: 'Explore my expertise in Python/Pytest automation, manual testing, API testing, React/Next.js development, and comprehensive QA methodologies.'
+  description: 'Explore my expertise in Node.js and Python/Pytest automation, Manual testing, API testing, React/Next.js development, and comprehensive QA methodologies.'
 }
 
 export default function SkillsPage() {
   const skillCategories = [
     {
-      title: "Python Test Automation & SQA",
+      title: "Node.js & Python/Pytest Automation",
       icon: <Code className="w-8 h-8" />,
       color: "blue",
       skills: [
+        { name: "Node.js Automation", level: 90, description: "Building scalable test automation and backend scripts using Node.js and JavaScript" },
         { name: "Python Programming", level: 92, description: "Advanced Python for test automation, scripting, and QA framework development" },
         { name: "Pytest Framework", level: 95, description: "Expert-level Pytest for comprehensive test automation, fixtures, and advanced reporting" },
-        { name: "Selenium WebDriver", level: 88, description: "Web UI automation testing using Selenium with Python for cross-browser testing" },
-        { name: "API Testing with Requests", level: 90, description: "RESTful API testing automation using Python Requests library and JSON validation" },
-        { name: "Test Framework Architecture", level: 86, description: "Designing scalable, maintainable test automation frameworks with Page Object Model" },
-        { name: "Data-Driven Testing", level: 90, description: "Parameterized testing with CSV, JSON, and database-driven test data management" },
-        { name: "Test Reporting & Analytics", level: 87, description: "Allure reports, pytest-html, and custom dashboards for test result analysis" },
-        { name: "CI/CD Test Integration", level: 82, description: "Integrating automated tests into Jenkins, GitHub Actions, and deployment pipelines" }
+        { name: "Playwright Framework", level: 89, description: "Modern end-to-end web automation with Playwright for Node.js, supporting cross-browser and parallel testing" },
+        { name: "Selenium WebDriver", level: 88, description: "Web UI automation testing using Selenium with Python and Node.js for cross-browser testing" },
+        { name: "API Testing (Requests & Supertest)", level: 90, description: "RESTful API testing automation using Python Requests and Node.js Supertest libraries" },
+        { name: "Test Framework Architecture", level: 86, description: "Designing scalable, maintainable test automation frameworks with Page Object Model and modular design" },
+        { name: "Data-Driven Testing", level: 90, description: "Parameterized testing with CSV, JSON, and database-driven test data management in both Python and Node.js" },
+        { name: "Test Reporting & Analytics", level: 87, description: "Allure, pytest-html, Mocha reports, and custom dashboards for test result analysis" },
+        { name: "CI/CD Test Integration", level: 82, description: "Integrating automated tests into Jenkins, GitHub Actions, and deployment pipelines for both Node.js and Python projects" }
       ]
     },
     {
@@ -118,27 +120,25 @@ export default function SkillsPage() {
           </h1>
           <div className="w-24 h-1 mx-auto rounded-full mb-6" style={{backgroundColor: '#104F8F'}}></div>
           <p className="text-xl max-w-3xl mx-auto leading-relaxed" style={{color: '#104F8F'}}>
-            Comprehensive expertise in Software Quality Assurance (SQA) with Python/Pytest automation frameworks, 
-            manual testing methodologies, and modern frontend development using React/Next.js for building robust, 
-            user-friendly web applications.
+            Node.js & Python/Pytest automation, Playwright E2E, API & manual testing, React/Next.js frontend. Robust, scalable, high-quality QA solutions.
           </p>
         </div>
 
         {/* Enhanced Skills Overview Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-12">
-          <div className="text-center p-2 rounded-lg transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+          <div className="text-center p-2 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
             <div className="text-xl font-bold mb-1" style={{color: '#104F8F'}}>1+</div>
             <div className="font-medium text-xs" style={{color: '#104F8F'}}>Years SQA Experience</div>
           </div>
-          <div className="text-center p-2 rounded-lg transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+          <div className="text-center p-2 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
             <div className="text-xl font-bold mb-1" style={{color: '#104F8F'}}>25+</div>
             <div className="font-medium text-xs" style={{color: '#104F8F'}}>Projects Tested & Developed</div>
           </div>
-          <div className="text-center p-2 rounded-lg transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+          <div className="text-center p-2 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
             <div className="text-xl font-bold mb-1" style={{color: '#104F8F'}}>40+</div>
             <div className="font-medium text-xs" style={{color: '#104F8F'}}>Technical Skills</div>
           </div>
-          <div className="text-center p-2 rounded-lg transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+          <div className="text-center p-2 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
             <div className="text-xl font-bold mb-1" style={{color: '#104F8F'}}>500+</div>
             <div className="font-medium text-xs" style={{color: '#104F8F'}}>Bugs Found & Fixed</div>
           </div>
@@ -149,7 +149,7 @@ export default function SkillsPage() {
           {skillCategories.map((category, categoryIndex) => (
             <div key={categoryIndex} className="space-y-4">
               {/* Category Header Card - Separate */}
-              <div className="rounded-lg transition-all duration-300 transform hover:scale-102 border backdrop-blur-md bg-white/10 shadow-lg p-4" style={{borderColor: '#B7C9E2'}}>
+              <div className="rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg p-4" style={{borderColor: '#B7C9E2'}}>
                 <div className="flex items-center gap-2">
                   <div className={`p-2 rounded-lg shadow-lg ${getColorClasses()}`} style={{backgroundColor: getCategoryBackground()}}>
                     {category.icon}
@@ -166,7 +166,7 @@ export default function SkillsPage() {
               {/* Skills Grid - Separate Container */}
               <div className="grid md:grid-cols-2 gap-3">
                 {category.skills.map((skill, skillIndex) => (
-                  <div key={skillIndex} className="space-y-2 p-3 rounded-lg hover:shadow-lg transition-all duration-300 transform hover:scale-102 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+                  <div key={skillIndex} className="space-y-2 p-3 rounded-lg hover:shadow-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
                     {/* Enhanced Skill Header */}
                     <div className="flex justify-between items-center">
                       <h3 className="font-bold text-sm" style={{color: '#104F8F'}}>{skill.name}</h3>
@@ -209,7 +209,7 @@ export default function SkillsPage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-4">
-            <div className="text-center p-4 rounded-lg transition-all duration-300 transform hover:scale-102 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+            <div className="text-center p-4 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
               <div className="w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3 shadow-lg" style={{backgroundColor: '#104F8F'}}>
                 <Code className="w-6 h-6 text-white" />
               </div>
@@ -219,7 +219,7 @@ export default function SkillsPage() {
               </p>
             </div>
 
-            <div className="text-center p-4 rounded-lg transition-all duration-300 transform hover:scale-102 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+            <div className="text-center p-4 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
               <div className="w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3 shadow-lg" style={{backgroundColor: '#104F8F'}}>
                 <Users className="w-6 h-6 text-white" />
               </div>
@@ -229,7 +229,7 @@ export default function SkillsPage() {
               </p>
             </div>
 
-            <div className="text-center p-4 rounded-lg transition-all duration-300 transform hover:scale-102 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
+            <div className="text-center p-4 rounded-lg transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg" style={{borderColor: '#B7C9E2'}}>
               <div className="w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3 shadow-lg" style={{backgroundColor: '#104F8F'}}>
                 <Palette className="w-6 h-6 text-white" />
               </div>
@@ -254,20 +254,18 @@ export default function SkillsPage() {
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
                 href="/projects"
-                className="text-white px-5 py-2 rounded-lg font-semibold transition-all duration-300 transform hover:scale-102 shadow-lg hover:shadow-xl text-sm"
-                style={{backgroundColor: '#104F8F'}}
-              >
+                className="text-white px-5 py-2 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl text-sm"
+                style={{backgroundColor: '#104F8F'}}>
                 View My Projects
               </a>
               <a
                 href="/hireme"
-                className="px-5 py-2 rounded-lg font-semibold transition-all duration-300 transform hover:scale-102 shadow-lg border-2 hover:shadow-xl text-sm"
+                className="px-5 py-2 rounded-lg font-semibold transition-all duration-300 shadow-lg border-2 hover:shadow-xl text-sm"
                 style={{
                   backgroundColor: 'transparent',
                   color: '#104F8F',
                   borderColor: '#B7C9E2'
-                }}
-              >
+                }}>
                 Get In Touch
               </a>
             </div>

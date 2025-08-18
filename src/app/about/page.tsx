@@ -28,13 +28,13 @@ export default function About() {
             <div className="flex justify-center lg:justify-end">
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200 rounded-full blur-sm opacity-15 group-hover:opacity-25 transition duration-1000 group-hover:duration-200"></div>
-                <div className="relative">
+                <div className="relative rounded-full p-2 bg-gradient-to-br from-[#B7C9E2] to-[#104F8F] shadow-2xl">
                   <Image
                     src="/assets/Profile2.jpeg"
                     alt="Hasib Ahmed - QA Engineer & Frontend Developer"
                     width={300}
                     height={300}
-                    className="rounded-full object-cover shadow-2xl transform group-hover:scale-105 transition-all duration-300"
+                    className="rounded-full object-cover border-4 border-white group-hover:scale-105 transition-all duration-300"
                     priority
                   />
                 </div>
@@ -90,13 +90,12 @@ export default function About() {
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
               {[
                 'Manual Testing',
-                'API Testing', 
+                'Test Automation', 
                 'Python/Pytest',
                 'TypeScript',
-                'React',
                 'Next.js',
                 'Node.js',
-                'Java',
+                'Javascript',
                 'HTML/CSS',
                 'Tailwind CSS',
                 'Git/GitHub',
@@ -104,10 +103,10 @@ export default function About() {
               ].map((skill) => (
                 <div 
                   key={skill} 
-                  className="group rounded-xl p-4 text-center transition-all duration-300 transform hover:scale-105 hover:shadow-lg border"
+                  className="group rounded-xl py-2 px-1 text-center transition-all duration-300 transform hover:scale-105 hover:shadow-lg border min-w-0"
                   style={{backgroundColor: '#B7C9E2', borderColor: '#104F8F'}}
                 >
-                  <span className="font-semibold text-sm md:text-base group-hover:opacity-80 transition-opacity" style={{color: '#104F8F'}}>{skill}</span>
+                  <span className="font-semibold text-sm md:text-base group-hover:opacity-80 transition-opacity whitespace-nowrap" style={{color: '#104F8F'}}>{skill}</span>
                 </div>
               ))}
             </div>
@@ -233,14 +232,14 @@ export default function About() {
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
                   href="/hireme"
-                  className="px-8 py-3 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
+                  className="px-8 py-2 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
                   style={{backgroundColor: '#104F8F'}}
                 >
                   Hire Me
                 </a>
                 <a
                   href="/contact"
-                  className="px-8 py-3 border-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg"
+                  className="px-8 py-2 border-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg"
                   style={{borderColor: '#104F8F', color: '#104F8F', backgroundColor: 'transparent'}}
                 >
                   Get In Touch

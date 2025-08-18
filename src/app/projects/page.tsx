@@ -225,18 +225,7 @@ export default function ProjectsPage() {
                     </div>
                   </div>
                   <div className="flex flex-row gap-2 sm:gap-3 mt-auto">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-1 sm:gap-2 px-2 sm:px-3 py-2 sm:py-2.5 border rounded-lg transition-all duration-200 text-xs sm:text-sm font-medium bg-white/20 hover:bg-white/30 hover:scale-105 min-w-0"
-                      style={{borderColor: '#B7C9E2', color: '#104F8F'}}
-                      tabIndex={0}
-                      onClick={e => e.stopPropagation()}
-                    >
-                      <Github className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0" />
-                      <span className="truncate">Code</span>
-                    </a>
+                    {/* Code button removed as requested */}
                     <a
                       href={project.live}
                       target="_blank"
@@ -284,7 +273,7 @@ export default function ProjectsPage() {
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
                   href="/hireme"
-                  className="px-6 sm:px-8 py-3 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
+                  className="px-6 sm:px-8 py-1 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
                   style={{backgroundColor: '#104F8F'}}
                 >
                   Hire Me
@@ -293,10 +282,10 @@ export default function ProjectsPage() {
                   href="https://github.com/hasib2k"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 sm:px-8 py-3 border-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center gap-3"
+                  className="px-6 sm:px-8 py-1 border-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center gap-2"
                   style={{borderColor: '#104F8F', color: '#104F8F', backgroundColor: 'transparent'}}
                 >
-                  <Github className="w-5 h-5" />
+                  <Github className="w-4 h-4" />
                   View GitHub
                 </a>
               </div>

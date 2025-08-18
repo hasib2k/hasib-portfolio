@@ -64,21 +64,12 @@ export default function PythonPytestAutomation() {
 
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-            <a
-              href="https://github.com/hasib2k/pytest-automation-framework"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-semibold text-white transition-all duration-300 hover:shadow-2xl transform hover:scale-105 shadow-xl"
-              style={{backgroundColor: '#104F8F'}}
-            >
-              <Github size={20} />
-              View Code
-            </a>
+            {/* View Code button removed as requested */}
             <a
               href="https://hasib-pytest-demo.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-semibold border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20 hover:scale-105"
+              className="flex items-center justify-center gap-2 px-8 py-2 rounded-2xl font-semibold border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20"
               style={{borderColor: '#B7C9E2', color: '#104F8F'}}
             >
               <ExternalLink size={20} />
@@ -91,7 +82,7 @@ export default function PythonPytestAutomation() {
             {features.map((feature, index) => (
               <div 
                 key={index}
-                className="p-8 rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20 hover:scale-105"
+                className="p-8 rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20"
                 style={{borderColor: '#B7C9E2'}}
               >
                 <feature.icon size={32} style={{color: '#104F8F'}} className="mb-4" />

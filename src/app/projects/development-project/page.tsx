@@ -19,8 +19,8 @@ export default function DevelopmentProjectPage() {
                 <h2 className="text-2xl font-bold mb-4" style={{color: '#104F8F'}}>Marcel Grace Website</h2>
                 <p className="mb-4" style={{color: '#104F8F'}}>A professional website for Marcel Grace, a software development company. Showcases innovative digital solutions, company portfolio, client success stories, and a full range of development services, all with a modern UI/UX and responsive design.</p>
                 <div className="flex gap-4">
-                  <a href="https://www.marcelgrace.com/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
-                    <span>Live Demo</span>
+                  <a href="https://www.marcelgrace.com/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
+                        <span>Live Demo</span>
                   </a>
                 </div>
               </div>
@@ -28,8 +28,8 @@ export default function DevelopmentProjectPage() {
                 <h2 className="text-2xl font-bold mb-4" style={{color: '#104F8F'}}>Hasib Portfolio Website</h2>
                 <p className="mb-4" style={{color: '#104F8F'}}>A modern, responsive portfolio website built with Next.js, React, and Tailwind CSS. Features smooth animations, professional design, and optimized performance to showcase skills and projects.</p>
                 <div className="flex gap-4">
-                  <a href="https://hasibportfolio.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
-                    <span>Live Demo</span>
+                  <a href="https://hasibportfolio.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
+                      <span>Live Demo</span>
                   </a>
                 </div>
               </div>
@@ -37,8 +37,8 @@ export default function DevelopmentProjectPage() {
                 <h2 className="text-2xl font-bold mb-4" style={{color: '#104F8F'}}>Sultanpur Al-Falah Islamic Center Website</h2>
                 <p className="mb-4" style={{color: '#104F8F'}}>A modern, informative website for Sultanpur Al-Falah Islamic Center, designed to share prayer times, community news, educational resources, and event updates. Built with Next.js and React, it offers a welcoming, accessible, and responsive experience for the local Muslim community.</p>
                 <div className="flex justify-center">
-                  <a href="https://safic.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
-                    <span>Live Demo</span>
+                  <a href="https://safic.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg border-2" style={{borderColor: '#B7C9E2', backgroundColor: 'transparent', color: '#104F8F'}}>
+                      <span>Live Demo</span>
                   </a>
                 </div>
               </div>
