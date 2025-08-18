@@ -177,7 +177,7 @@ export default function ProjectsPage() {
             {filteredProjects.map((project) => (
               <div
                 key={project.id}
-                className="group rounded-2xl p-5 sm:p-6 transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg focus:outline-none focus:ring-4 focus:ring-blue-200 cursor-pointer flex flex-col h-full"
+                className="group rounded-2xl p-5 sm:p-6 transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg focus:outline-none focus:ring-4 focus:ring-blue-200 cursor-pointer flex flex-col h-full"
                 style={{borderColor: '#B7C9E2'}}
                 tabIndex={0}
                 role="button"
@@ -201,7 +201,7 @@ export default function ProjectsPage() {
                 aria-label={`View details for ${project.title}`}
               >
                 <div className="flex flex-col flex-grow">
-                  <h3 className="text-lg sm:text-xl font-bold mb-3 group-hover:underline" style={{color: '#104F8F'}}>
+                  <h3 className="text-lg sm:text-xl font-bold mb-3" style={{color: '#104F8F', textDecoration: 'none'}}>
                     {project.title}
                   </h3>
                   <p className="text-sm sm:text-base leading-relaxed mb-4 flex-grow" style={{color: '#104F8F'}}>

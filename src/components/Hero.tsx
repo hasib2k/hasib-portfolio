@@ -255,7 +255,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 + index * 0.05, duration: 0.4 }}
-              className="text-center p-4 sm:p-6 rounded-2xl transition-all duration-300 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg"
+              className="text-center p-4 sm:p-6 rounded-2xl transition-all duration-300 border backdrop-blur-md bg-white/10 shadow-lg"
               style={{borderColor: '#B7C9E2'}}
             >
               <div className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2" style={{color: '#104F8F'}}>

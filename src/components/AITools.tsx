@@ -12,9 +12,9 @@ export default function AITools() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {/* Copilot Robot */}
-          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
+          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
             {/* Floating icon */}
-            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
+            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
               <div className="w-6 h-6 rounded-full bg-white/30"></div>
             </div>
             <h3 className="text-lg sm:text-2xl font-bold mb-3 sm:mb-4 transition-colors duration-300" style={{color: '#104F8F'}}>
@@ -26,7 +26,7 @@ export default function AITools() {
                 href="https://github.com/features/copilot"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
+                className="flex-1 flex items-center justify-center gap-2 px-4 py-1.5 sm:py-2 rounded-xl font-medium transition-all duration-300 border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
               >
                 <ExternalLink size={18} />
                 <span>Learn More</span>
@@ -34,9 +34,9 @@ export default function AITools() {
             </div>
           </div>
           {/* ChatGPT */}
-          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
+          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
             {/* Floating icon */}
-            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
+            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
               <div className="w-6 h-6 rounded-full bg-white/30"></div>
             </div>
             <h3 className="text-lg sm:text-2xl font-bold mb-3 sm:mb-4 transition-colors duration-300" style={{color: '#104F8F'}}>
@@ -48,7 +48,7 @@ export default function AITools() {
                 href="https://chat.openai.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
+                className="flex-1 flex items-center justify-center gap-2 px-4 py-1.5 sm:py-2 rounded-xl font-medium transition-all duration-300 border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
               >
                 <ExternalLink size={18} />
                 <span>Try ChatGPT</span>
@@ -56,9 +56,9 @@ export default function AITools() {
             </div>
           </div>
           {/* Midjourney */}
-          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 transform hover:scale-105 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
+          <div className="group relative rounded-2xl p-5 sm:p-8 transition-all duration-500 border backdrop-blur-md bg-white/10 shadow-lg flex flex-col justify-between w-full" style={{borderColor: '#B7C9E2', minHeight: '260px'}}>
             {/* Floating icon */}
-            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
+            <div className="absolute -top-4 -right-4 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-transform duration-300" style={{backgroundColor: '#104F8F'}}>
               <div className="w-6 h-6 rounded-full bg-white/30"></div>
             </div>
             <h3 className="text-lg sm:text-2xl font-bold mb-3 sm:mb-4 transition-colors duration-300" style={{color: '#104F8F'}}>
@@ -70,7 +70,7 @@ export default function AITools() {
                 href="https://www.midjourney.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
+                className="flex-1 flex items-center justify-center gap-2 px-4 py-1.5 sm:py-2 rounded-xl font-medium transition-all duration-300 border-2 border-[#B7C9E2] bg-transparent text-[#104F8F] hover:bg-[#104F8F] hover:text-white hover:border-[#104F8F]"
               >
                 <ExternalLink size={18} />
                 <span>Explore Midjourney</span>
