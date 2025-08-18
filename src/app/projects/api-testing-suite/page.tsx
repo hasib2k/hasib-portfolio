@@ -1,6 +1,6 @@
 'use client'
 
-import { Github, ExternalLink, Server, TestTube, BarChart, Shield } from 'lucide-react'
+import { ExternalLink, Server, TestTube, BarChart, Shield } from 'lucide-react'
 import ProjectBackButton from '@/components/ProjectBackButton'
 
 export default function ApiTestingSuite() {

@@ -1,6 +1,6 @@
 'use client'
 
-import { Github, ExternalLink, Code, TestTube, Zap, Settings } from 'lucide-react'
+import { ExternalLink, Code, TestTube, Zap, Settings } from 'lucide-react'
 import ProjectBackButton from '@/components/ProjectBackButton'
 
 export default function PythonPytestAutomation() {

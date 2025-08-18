@@ -10,35 +10,35 @@ export default function Projects() {
       slug: "wyzrfriends-social-platform",
       github: "https://wyzrfriends.com/",
       live: "https://wyzrfriends.com/",
-      description: "A vibrant social networking platform with real-time chat, group creation, event management, and a modern, mobile-friendly UI.",
+  description: "A vibrant, full-featured social networking platform enabling real-time chat, group creation, event management, and media sharing. Built with scalable cloud technologies, it offers push notifications, privacy controls, and a modern, mobile-friendly UI. Designed for seamless user experience, community engagement, and secure interactions across devices.",
     },
     {
       title: "JICA Official Website",
       slug: "jica-official-website",
       github: "https://www.jica.go.jp/english/",
       live: "https://www.jica.go.jp/english/",
-      description: "Official portal for the Japan International Cooperation Agency, offering global development resources, project updates, and news. Accessible, multilingual, and optimized for performance.",
+  description: "Official portal for the Japan International Cooperation Agency, providing global development resources, project updates, news, and interactive data tools. Features multilingual support, advanced search, accessibility enhancements, and responsive design. Built for high performance, security, and seamless user experience across devices.",
     },
     {
       title: "Marcel Grace Website",
       slug: "marcel-grace-website",
       github: "https://github.com/hasib2k/marcel_grace",
       live: "https://www.marcelgrace.com/",
-      description: "Professional website for Marcel Grace, a software development company. Showcases digital solutions, portfolio, and services with modern UI/UX.",
+  description: "Professional website for Marcel Grace, a software development company. Features a dynamic portfolio, service listings, client testimonials, and contact forms. Built with modern frameworks for fast performance, SEO, and accessibility. The site uses a clean, modern UI/UX with interactive elements and mobile-first design principles.",
     },
     {
       title: "Hasib Portfolio Website",
       slug: "react-nextjs-portfolio",
       github: "https://github.com/hasib2k/hasib-portfolio",
       live: "https://hasibportfolio.vercel.app/",
-      description: "Modern, responsive portfolio website built with Next.js, React, and Tailwind CSS.",
+  description: "A modern, responsive portfolio website featuring animated hero section, interactive project showcases, contact form, FAQ, and blog. Built with Next.js, React, and Tailwind CSS, it emphasizes performance, accessibility, and a professional blue glassmorphism design. Includes smooth transitions, mobile-first layouts, and integration with social media and downloadable resume.",
     },
     {
       title: "Sultanpur Al-Falah Islamic Center Website",
       slug: "sultanpur-al-falah-islamic-center-website",
       github: null,
       live: "https://safic.vercel.app/",
-      description: "Informative website for Sultanpur Al-Falah Islamic Center, sharing prayer times, news, resources, and events.",
+  description: "A comprehensive, community-focused website for Sultanpur Al-Falah Islamic Center. Features daily prayer times, event calendar, news updates, educational resources, and donation options. Built with modern web technologies for accessibility, mobile responsiveness, and ease of use, supporting the local community and visitors.",
     }
   ];
 
@@ -81,7 +81,12 @@ export default function Projects() {
                 </div>
 
                 {/* No logo/image */}
-                <a href={projectRoute} className="block focus:outline-none">
+                <a
+                  href={project.live ? project.live : projectRoute}
+                  className="block focus:outline-none"
+                  target={project.live ? "_blank" : undefined}
+                  rel={project.live ? "noopener noreferrer" : undefined}
+                >
                   <h3 className="text-lg sm:text-2xl font-bold mb-2 sm:mb-3 transition-colors duration-300" style={{color: '#104F8F'}}>
                     {project.title}
                   </h3>

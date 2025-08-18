@@ -1,6 +1,6 @@
 'use client'
 
-import { Github, ExternalLink, FileText, Bug, BarChart3, CheckSquare } from 'lucide-react'
+import { ExternalLink, FileText, Bug, BarChart3, CheckSquare } from 'lucide-react'
 import ProjectBackButton from '@/components/ProjectBackButton'
 
 export default function ManualTestingPortal() {

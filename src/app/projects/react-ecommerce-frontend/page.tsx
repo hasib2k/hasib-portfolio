@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { Github, ExternalLink, ShoppingCart, Palette, Zap, TestTube } from 'lucide-react'
+import { ExternalLink, ShoppingCart, Palette, Zap, TestTube } from 'lucide-react'
 import ProjectBackButton from '@/components/ProjectBackButton'
 
 export const metadata: Metadata = {

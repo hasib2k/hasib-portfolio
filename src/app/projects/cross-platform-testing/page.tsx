@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { Github, Monitor, Smartphone, TestTube, BarChart } from 'lucide-react'
+import { Monitor, Smartphone, TestTube, BarChart } from 'lucide-react'
 import ProjectBackButton from '@/components/ProjectBackButton'
 
 export const metadata: Metadata = {
@@ -8,9 +8,7 @@ export const metadata: Metadata = {
 }
 
 export default function CrossPlatformTestingFramework() {
-  const technologies = [
-    'Python', 'Pytest', 'Selenium', 'Appium', 'Requests', 'Allure Reports'
-  ]
+  // Removed unused technologies variable
 
   const features = [
     {
@@ -52,19 +50,14 @@ export default function CrossPlatformTestingFramework() {
             </p>
           </div>
 
-          {/* Action Buttons */}
-          {/* View Code button removed as requested */}
-          </div>
-
           {/* Features */}
           <div className="grid md:grid-cols-2 gap-8 mb-16">
             {features.map((feature, index) => (
               <div 
                 key={index}
                 className="p-8 rounded-2xl border backdrop-blur-md bg-white/10 shadow-lg transition-all duration-300 hover:bg-white/20"
-                style={{borderColor: '#B7C9E2'}}
               >
-                <feature.icon size={32} style={{color: '#104F8F'}} className="mb-4" />
+                <feature.icon className="w-10 h-10 mb-4 text-blue-700" />
                 <h3 className="text-xl font-bold mb-3" style={{color: '#104F8F'}}>
                   {feature.title}
                 </h3>
@@ -111,5 +104,6 @@ export default function CrossPlatformTestingFramework() {
           </div>
         </div>
       </div>
+    </div>
   )
 }
