@@ -7,13 +7,7 @@ export default function QuickChatButton() {
   return (
     <>
       <button
-        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 sm:px-5 py-3 rounded-full text-white shadow-lg transition-all duration-300 focus:outline-none focus:ring-2 hover:scale-105 hover:shadow-xl cursor-pointer border"
-        style={{
-          fontWeight: '600',
-          background: 'linear-gradient(135deg, #0d4073 0%, #104F8F 100%)',
-          borderColor: 'rgba(16, 79, 143, 0.7)',
-          boxShadow: '0 8px 24px 0 rgba(16, 79, 143, 0.32), inset 0 1px 0 rgba(16, 79, 143, 0.18)'
-        }}
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 sm:px-5 py-3 rounded-full text-white font-semibold shadow-lg transition-all duration-300 focus:outline-none focus:ring-2 hover:scale-105 hover:shadow-xl cursor-pointer border border-blue-700 bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700"
         aria-label="WhatsApp Chat"
         onClick={() => setShowPopup(true)}
       >
@@ -25,13 +19,9 @@ export default function QuickChatButton() {
       {showPopup && (
         <div className="fixed inset-0 z-50 flex items-end justify-end">
           <div className="bg-black/40 absolute inset-0" onClick={() => setShowPopup(false)}></div>
-          <div className="relative m-6 w-full max-w-xs rounded-xl shadow-xl p-6 flex flex-col items-center animate-fadeIn border" style={{
-            background: 'linear-gradient(135deg, #18304a 0%, #104F8F 100%)',
-            borderColor: 'rgba(16, 79, 143, 0.7)',
-            boxShadow: '0 8px 20px 0 rgba(16, 79, 143, 0.22), inset 0 1px 0 rgba(16, 79, 143, 0.18)'
-          }}>
-      <h4 className="text-lg font-semibold mb-2" style={{color: '#60a5fa'}}>WhatsApp Chat</h4>
-            <p className="mb-4 text-white-700 text-center">Send a message to Hasib on WhatsApp:</p>
+      <div className="relative m-6 w-full max-w-xs rounded-xl shadow-xl p-6 flex flex-col items-center animate-fadeIn border border-blue-700 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700">
+    <h4 className="text-lg font-semibold mb-2 text-blue-200">WhatsApp Chat</h4>
+      <p className="mb-4 text-blue-100 text-center">Send a message to Hasib on WhatsApp:</p>
             <form
               className="w-full flex flex-col gap-3"
               onSubmit={(e: React.FormEvent<HTMLFormElement>) => {
@@ -46,18 +36,13 @@ export default function QuickChatButton() {
               <textarea
                 name="message"
                 rows={3}
-                className="w-full rounded-lg border border-blue-300 p-2 text-white-800 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                className="w-full rounded-lg border border-blue-300 p-2 text-blue-100 bg-blue-900/60 placeholder-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Type your message..."
                 required
               />
               <button
                 type="submit"
-                className="w-full px-4 py-2 rounded-xl font-medium text-white border transition-all duration-300 hover:scale-105"
-                style={{
-                  background: 'linear-gradient(135deg, #0d4073 0%, #104F8F 100%)',
-                  borderColor: 'rgba(16, 79, 143, 0.7)',
-                  boxShadow: '0 4px 12px 0 rgba(16, 79, 143, 0.22), inset 0 1px 0 rgba(16, 79, 143, 0.18)'
-                }}
+                className="w-full px-4 py-2 rounded-xl font-medium text-white border border-blue-700 bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700 transition-all duration-300 hover:scale-105 shadow-lg"
               >
                 Send to WhatsApp
               </button>
